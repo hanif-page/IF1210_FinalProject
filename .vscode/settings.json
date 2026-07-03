@@ -1,0 +1,34 @@
+{
+    "files.associations": {
+        "*.ejs": "html",
+        "menu-help.h": "c",
+        "global-var.h": "c",
+        "stdlib.h": "c",
+        "reset-password-user": "c",
+        "string.h": "c",
+        "register-doctor.h": "c",
+        "reset-password-user.h": "c",
+        "stat.h": "c",
+        "hospitalconfig.h": "c",
+        "consumedmedicine.h": "c",
+        "set.h": "c",
+        "display-hospital-queue.h": "c",
+        "antrian-saya.h": "c",
+        "drink-cure.h": "c",
+        "load-data.h": "c"
+    },
+    "C_Cpp.default.configurationProvider": "ms-vscode.cpptools",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/src/header"
+    ],
+    "C_Cpp.debugging.customLaunchSetupCommands": [
+        {
+            "text": "-exec set print pretty on"
+        }
+    ],
+    "C_Cpp.default.compilerPath": "gcc",
+    "files.exclude": {
+        "build": true
+    },
+    "makefile.makefilePath": "./src/"
+}
